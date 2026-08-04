@@ -12,6 +12,11 @@ We Have More Templates for You
 Looking for more templates? Just browse through all our Free Website Templates and find what you’re looking for. But if you don’t find any website template you can use, you can try our Free Web Design service and tell us all about it. Maybe you’re looking for something different, something special. And we love the challenge of doing something different and something special.
 
 Be Part of Our Community
+
+
+
+<img width="219" height="277" alt="image" src="https://github.com/user-attachments/assets/38cdbf0a-2509-40ea-b4ee-8fa881638250" />
+
 If you’re experiencing issues and concerns about this website template, join the discussion on on our forum and meet other people in the community who share the same interests with you.
 
 Template details
